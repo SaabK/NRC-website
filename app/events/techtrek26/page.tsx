@@ -236,7 +236,7 @@ export default function TechTrek26Page() {
               />
             </div>
 
-            <div>
+            {/* <div>
               <label
                 htmlFor="needsAccommodation"
                 className="flex items-center gap-3 cursor-pointer select-none min-h-[52px] bg-[#060810] border border-[rgba(232,79,14,0.2)] px-4 py-3 md:px-5 md:py-4 hover:border-[#E84F0E] transition-all duration-300"
@@ -252,7 +252,7 @@ export default function TechTrek26Page() {
                   I need accommodation at NUST for the 2-day workshop event (Extra charges: 1200 pkr)
                 </span>
               </label>
-            </div>
+            </div> */}
 
           </div>
 
