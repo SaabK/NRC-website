@@ -104,8 +104,8 @@ export interface TechTrekSectionCopy {
 }
 
 export interface TechTrekData {
-  startDate: string | null;
-  endDate: string | null;
+  startDate: string;
+  endDate: string;
   venue: string;
   registrationUrl: string;
   registrationDeadline: string;
